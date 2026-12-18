@@ -1,0 +1,15 @@
+{
+  "name": "EaglerXVelocity",
+  "forwardPorts": [8081, 25577],
+  "portsAttributes": {
+    "8081": {
+      "label": "EaglerXServer WebSocket",
+      "onAutoForward": "notify",
+      "protocol": "https"
+    },
+    "25577": {
+      "label": "Velocity Minecraft",
+      "onAutoForward": "notify"
+    }
+  }
+}
