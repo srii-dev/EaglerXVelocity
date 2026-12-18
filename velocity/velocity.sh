@@ -1,4 +1,6 @@
 #!/bin/bash
+trap 'exit 0' INT TERM
+
 while [ true ]; do
     java -Xms2560M -Xmx2560M -jar velocity.jar
 
