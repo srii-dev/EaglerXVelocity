@@ -35,7 +35,9 @@ chmod +x velocity.sh
 The Codespace is configured to forward ports `8081` (EaglerXServer WebSocket) and
 `25577` (Velocity). Start the proxy and check the **Ports** tab for the forwarded
 addresses. Port `8081` is private by default; change its visibility there if public
-access is allowed for your Codespace.
+access is allowed for your Codespace. The EaglerXServer listener uses plain HTTP
+inside the Codespace; Codespaces provides HTTPS externally, so Eaglercraft clients
+should use the forwarded address with the `wss://` scheme.
 ## Commands for limbo (login)
 ```bash
 cd limbo
